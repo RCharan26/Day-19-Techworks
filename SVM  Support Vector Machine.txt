@@ -1,0 +1,12 @@
+SVM : Support Vector Machine
+
+Both problem solved
+high dimension data
+small or medium amount data
+he draw the hyperplane --> boundary (smooth, hard)
+using hyperplane we can make the decisions
+use some margin
+use support vector point
+
+kernel - using kernel we can make hyperplanes and kernel makes boundaries.
+kernel - linear, sigmoid, RBF, Polynomial, 
